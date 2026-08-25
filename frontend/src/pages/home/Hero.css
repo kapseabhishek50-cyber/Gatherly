@@ -1,0 +1,462 @@
+#heroo{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: Italic;
+  width: 100%;
+  height: auto;
+  background-image: radial-gradient(
+  400% 240% at 50% 100%, 
+  rgb(255, 255, 255) 0%, 
+  rgb(255, 255, 255) 10%, 
+  rgb(199, 197, 253) 15%, 
+  rgb(199, 197, 253) 16%, 
+  rgba(154, 103, 250, 0.6) 17%, 
+  rgba(154, 103, 250, 0.6) 21%, 
+  rgb(38, 76, 171) 28%, 
+  rgb(38, 76, 171) 35%, 
+  rgb(0, 3, 29) 45%, 
+  rgb(0, 3, 29) 100%
+);
+
+
+overflow: hidden;
+
+}
+
+
+.navmain{
+  background-color: #ffff;
+}
+
+.heroSec{
+    font-size: 3.375rem;
+    color: white;
+}
+
+.hero-Cards{
+    width: 250px;
+    height: 350px;
+}
+.sub-card{
+  border-radius: 1.25rem;
+}
+.hero-Cards img{
+  border-radius: 1.25rem;
+}
+.herobtn{
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+#subherobtn1{
+  
+  background-color: rgb(0, 2, 33);
+  padding: 0.5rem 2rem 0.5rem 2rem !important;
+  border-radius: 1.2rem;
+  
+}
+#subherobtn2{
+
+  padding: 0.5rem 2.2rem 0.5rem 2.2rem !important;
+  border-radius: 1.2rem;
+}
+
+.hero-Cards:hover{
+  transition: 0.25s;
+    width: 260px;
+    height: 360px;
+
+}
+.navmain4{
+  display: flex;
+  justify-content: center;
+}
+
+.sub-card:hover{
+    box-shadow: 14px 14px 20px rgba(0, 0, 0, 0.1);
+}
+  .navmain2{
+    background-color: #ffff;
+  }
+.my-note{
+    color: rgb(127, 23, 246);
+    background: linear-gradient(90deg, rgb(127, 23, 246) 0%, rgb(41, 67, 98) 50%, rgba(141, 93, 247, 1) 100%);
+    background-image: linear-gradient(90deg, rgb(131, 23, 246) 0%, rgb(95, 116, 141) 50%, rgb(141, 93, 247) 100%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.video-note{
+  border-radius: 3rem;
+}
+
+.hero-Cards2{
+    width: 360px;
+    height: 450px;
+    justify-content: space-around;
+
+}
+.sub-card2{
+  border-radius: 1.25rem;
+}
+.hero-Cards2 img{
+  border-radius: 1.25rem;
+}
+.hero-Cards2 button{
+  border-radius: 1.25rem;
+}
+.hero-Cards3 button{
+  border-radius: 1.25rem;
+}
+
+.platfrom img{
+  width: 30rem;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.25rem;
+}
+
+nav{
+  width: 100wh;
+  height: 5rem;
+}
+
+.news-card img{
+  margin-left: 1.5rem;
+  width: 21rem;
+  height: 25rem;
+}
+.news-card2 img{
+  display: flex;
+  width: 21rem;
+  height: 10rem;
+}
+
+.noteimg{
+   border-radius: 1rem;
+}
+
+
+ .hero-Cards3 img:hover{
+  transition: 0.25s;
+  width: 22rem;
+  height: 11rem;
+  box-shadow: 14px 14px 20px rgba(0, 0, 0, 0.1);
+}
+ .hero-Cards4 img:hover{
+  transition: 0.25s;
+  width: 22rem;
+  height: 26rem;
+  box-shadow: 14px 14px 20px rgba(0, 0, 0, 0.1);
+
+}
+.open-account-text{
+  font-size: 3.5rem;
+}
+
+.herobtn2{
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+  #subherobtn3{
+  padding: 0.5rem 2rem 0.5rem 2rem !important;
+    justify-content: center;
+  }
+.ratings{
+  background-color: transparent;
+}
+
+@media screen and (max-width: 991px) {
+  .hero-Cards{
+  width: 300px;
+  height: 420px;
+
+}
+.sub-card{
+  display: flex;
+  justify-items: center;
+
+}
+.hero-Cards:hover{
+  transition: 0.25s;
+    width: 310px;
+    height: 430px;
+}
+
+.sub-card:hover{
+    box-shadow: 14px 14px 20px rgba(0, 0, 0, 0.1);
+}
+.platval{
+  display: none;
+}
+.plattext{
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+.platimg{
+  display: flex;
+  flex-wrap: wrap;
+}
+.plattexs{
+  width: 100%;
+}
+.platimg {
+
+  justify-content: center;
+}
+.ratings{
+  background-color: transparent;
+}
+
+.news-card2 img{
+  display: none;
+}
+.hero-Cards4{
+  display: flex;
+
+}
+.open-account-text{
+  font-size: 3rem;
+}
+.hero-Cards3{
+  display: flex;
+  justify-content: center;
+
+}
+.herobtn{
+  display: flex;
+  justify-content:space-around !important;
+}
+
+  .navmain4{
+    display: none;
+  }
+  .navmain3{
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .herobtn{
+    display: flex;
+    flex-direction: column;
+
+  }
+  #subherobtn1{
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+    justify-content: center;
+    width: 100%;
+  }
+  #subherobtn2{
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+    justify-content: center;
+  }
+  .hero-Cards{
+    margin-bottom: 1rem !important;
+    width: calc(100% - 1rem);
+    height: calc(100% - 1rem);
+  }
+  .hero-Cards:hover{
+  transition: 0.25s;
+    width:  100%;
+    height: 100%;
+}
+  .hero-Cards5{
+    display: flex;
+    flex-direction: column;
+    width: 50rem !important;
+    height: 35rem !important;
+    margin-bottom: 3rem !important;
+  }
+  .video-note{
+    width: 100% !important;
+    height: auto !important;
+  }
+  .brand-rating{
+    display: none !important;
+  }
+ .hero-Cards4 {
+  display: flex;
+  flex-direction: column;
+  width: 100% !important;
+  height: auto !important;
+
+  }
+  .news-card2{
+    display: none !important;
+  }
+  .news-card img{
+  margin-bottom: 1.5rem;
+  width: calc(100% - 1rem);
+  height: calc(100% - 1rem);
+}
+ .hero-Cards4 img:hover{
+  width: 100%;
+  height: auto;
+  }
+  .sales{
+    display: none;
+  }
+  .navmain3{
+    display: flex;
+  }
+  .navmain4{
+    display: none;
+  }
+
+
+}
+
+
+@media screen and (max-width: 479px){
+  .my-notes{
+    display: flex;
+    flex-direction: column;
+  }
+  .notetxt{
+    width: 100%;
+    height: auto;
+    text-align: center;
+  }
+  .noteimg{
+    display: none;
+  }
+  .notebtn{
+    width: 100% !important;
+  }
+  .support{
+    display: none;
+  }
+    .hero-Cards5{
+    margin: 0px !important;
+  }
+  .sub-card{
+    margin: 0px !important;
+
+  }
+  .download{
+    display: none;
+  }
+  .news-card img {
+    margin-left: 0.5rem;
+  }
+  .open-account-text{
+    font-size: 2rem;
+  }
+
+  .navmain2{
+    display: none;
+
+  }
+  .navmain3{
+    justify-content: start;
+    
+  }
+
+}
+
+.landingPageContainer {
+  width: 100vw;
+  height: 100vh;
+  background: url("/public/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+}
+
+.landingPageContainer nav {
+  padding-inline: 1.2rem;
+  padding-block: 1.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.landingPageContainer nav h2 {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.landingPageContainer nav .navlist {
+  display: flex;
+  gap: 1.6rem;
+  cursor: pointer;
+
+}
+
+.landingMainContainer {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 3rem;
+  height: 80vh;
+  align-items: center;
+}
+
+.landingMainContainer>div:nth-child(1) {
+  font-size: 2.2rem;
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] {
+  background: #D97500;
+  width: fit-content;
+  padding: 1rem;
+  border-radius: 20px;
+  margin-top: 1.9rem;
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.7rem;
+}
+
+.landingMainContainer>div:nth-child(2) img {
+  height: 70vh;
+  width: auto;
+}
+
+.navBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 20px;
+  text-align: center;
+
+}
+.meetContainer {
+  display: flex;
+  padding-inline: 20px;
+  height: 80vh;
+  gap: 10vw;
+  justify-content: center;
+}
+
+
+
+.leftPanel {
+  height: 100%;
+  display: flex;
+  align-items: center;
+
+}
+
+.rightPanel {
+  display: flex;
+  align-items: center;
+}
+
+.rightPanel > img {
+  width: 30vw;
+  height: auto;
+  border-radius: 20px;
+}
+
+
+
+
